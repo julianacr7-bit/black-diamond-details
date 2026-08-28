@@ -1,1 +1,1 @@
-# black-diamond-details
+    index.html — GitHub Pages looks for index.html
